@@ -33,6 +33,7 @@ It's my pleasure if this repository is helpful to you.
 | `gf-review` | Gate the greenfield workflow on user verification after implementation. |
 | `git-commit` | Create Conventional Commits from the current diff. |
 | `grill-me` | Interview-driven review to sharpen a plan or design. |
+| `how` | Explain how a codebase works and trace runtime flows; optionally critique architecture. |
 | `humanizer` | Rewrite AI-sounding text so it reads more naturally. |
 | `humanizer-zh` | Remove AI-writing traces from Chinese text. |
 | `latency-critical-systems` | Optimize and verify latency-sensitive systems using p50/p95/p99 metrics. |
